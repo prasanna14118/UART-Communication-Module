@@ -1,0 +1,9 @@
+*.vcd
+*.vvp
+work/
+*.jou
+*.log
+.Xil/
+*.wdb
+*.out
+*.bin
